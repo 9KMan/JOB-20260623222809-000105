@@ -1,9 +1,10 @@
-# Phase 06: Out-of-Scope
+# Phase 6: Out-of-Scope
 
 ## Phase Goal
 Explicitly document what is NOT included in this build.
 
 ## Files to Create
+
 ```file:OUT_OF_SCOPE.md
 # Out of Scope
 

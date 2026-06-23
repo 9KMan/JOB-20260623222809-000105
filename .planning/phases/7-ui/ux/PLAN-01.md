@@ -1,21 +1,19 @@
-# Phase 07: UI/UX
+# Phase 7: UI/UX
 
 ## Phase Goal
 Define the user interface approach, layouts, and UX patterns.
 
 ## Files to Create
-(Phase 7 is documentation/verification-only — no additional source files)
+
+(Phase 7 is planning/UX-design-only — no source files to create)
 
 ## Verification Checklist
 Based on SPEC.md acceptance criteria:
 
-1. [ ] Core functionality implemented per SPEC.md
-2. [ ] API endpoints return correct status codes
-3. [ ] Database migrations run successfully
-4. [ ] Environment variables documented in .env.example
-5. [ ] Docker Compose starts all services
-6. [ ] No hardcoded secrets in source code
+1. [ ] UI approach defined per SPEC.md
+2. [ ] Layouts and navigation documented
+3. [ ] UX patterns and component inventory defined
 
 ## Done When
-- All verification items are checked or marked NA
-- Build produces no errors or warnings
+- UI/UX approach documented
+- All verification items checked or marked NA

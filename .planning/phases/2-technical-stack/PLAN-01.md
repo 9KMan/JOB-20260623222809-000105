@@ -1,29 +1,37 @@
-# Phase 02: Technical Stack
+# Phase 2: Technical Stack
 
 ## Phase Goal
 Select and justify the technology stack, frameworks, and tools.
 
 ## Tech Stack
-Solution Architecture, Docker, Software Architecture & Design, RabbitMQ, Apache ActiveMQ, Messaging System, Queueing, Erlang, Infrastructure Management, Microservice
+Message Broker:** RabbitMQ (cluster, HA, federation), Runtime:** Erlang/OTP (RabbitMQ internals, plugin development), Container:** Docker, Languages:** Python (for tooling/test scripts), Bash, Monitoring:** Prometheus, Grafana
 
 ## Files to Create
+
 ```file:requirements.txt
-# Dependencies for: Solution Architecture, Docker, Software Architecture & Design, RabbitMQ, Apache ActiveMQ, Messaging System, Queueing, Erlang, Infrastructure Management, Microservice
+pika>=1.3.0
+prometheus-client>=0.19.0
+pyyaml>=6.0
+requests>=2.31.0
+jinja2>=3.1.0
+pytest>=8.0
+pytest-cov>=4.1.0
+
 ```
 
 ```file:.env.example
 DATABASE_URL=postgresql+asyncpg://user:pass@localhost/dbname
-SECRET_KEY=change-me
+SECRET_KEY=***replace-with-random-secret***
 ```
 
 ```file:Dockerfile
 FROM python:3.11-slim
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt 2>/dev/null || echo "deps-install"
+RUN pip install --no-cache-dir -r requirements.txt 2>/dev/null || true
 COPY . .
 EXPOSE 8000
-CMD python main.py
+CMD python -m pytest
 ```
 
 ```file:docker-compose.yml

@@ -1,16 +1,17 @@
-# Phase 05: Project Structure
+# Phase 5: Project Structure
 
 ## Phase Goal
 Establish the directory layout, module boundaries, and file organization.
 
 ## Files to Create
+
 ```file:README.md
-# Project
+# # Senior RabbitMQ SME & Architect
 
 **Built by: KMan | AI-Augmented Engineering Factory**
 
 ## Business Problem Solved
-[Extract from SPEC.md — what pain point does this solve? Who benefits? What is the measurable outcome?]
+[Extract from SPEC.md — what pain point does this solve? Who benefits?]
 
 ## Quick Start
 ```
@@ -23,7 +24,7 @@ uvicorn app.main:app --reload  # or: npm run dev
 ```
 
 ## Tech Stack
-Solution Architecture, Docker, Software Architecture & Design, RabbitMQ, Apache ActiveMQ, Messaging System, Queueing, Erlang, Infrastructure Management, Microservice
+Message Broker:** RabbitMQ (cluster, HA, federation), Runtime:** Erlang/OTP (RabbitMQ internals, plugin development), Container:** Docker, Languages:** Python (for tooling/test scripts), Bash, Monitoring:** Prometheus, Grafana
 
 ## Project Structure
 ```

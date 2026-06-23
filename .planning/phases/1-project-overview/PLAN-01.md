@@ -1,11 +1,13 @@
-# Phase 01: Project Overview
+# Phase 1: Project Overview
 
 ## Phase Goal
 Define the complete project scope, context, and success criteria.
 
 ## Project Context
-- Project: Project
-- Tech Stack: Solution Architecture, Docker, Software Architecture & Design, RabbitMQ, Apache ActiveMQ, Messaging System, Queueing, Erlang, Infrastructure Management, Microservice
+- Project: # Senior RabbitMQ SME & Architect
+
+**Built by: KMan | AI-Aug
+- Tech Stack: Message Broker:** RabbitMQ (cluster, HA, federation), Runtime:** Erlang/OTP (RabbitMQ internals, plugin development), Container:** Docker, Languages:** Python (for tooling/test scripts), Bash, Monitoring:** Prometheus, Grafana
 
 ## Scope Summary
 Extract from SPEC.md:
