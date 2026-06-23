@@ -1,61 +1,77 @@
-# Senior RabbitMQ SME & Architect
+# Specification: I am looking for a RabbitMQ SME to work as a RabbitMQ consultant to perform health checks and assessments on RabbitMQ installations for clients. This will include analyzing the RabbitMQ configuration, architecture, and code interfacing with Rabbit. Requires a high level of expertise and understanding of RabbitMQ. These will be ongoing Engagements, which will be for Two to Four weeks at a time, but could be longer. This individual will also be responsible for customer support requests.
 
-**Built by: KMan | AI-Augmented Engineering Factory**
+## 1. Project Overview
 
-## 1. Overview
-
-RabbitMQ consulting engagement — health checks, assessments, and architecture review for client RabbitMQ installations. Ongoing engagements (2-4 weeks each, potentially longer), with customer support responsibilities. Client is a consulting firm requiring deep RabbitMQ expertise across cluster architecture, high-availability, performance, and security.
+**Project:** I am looking for a RabbitMQ SME to work as a RabbitMQ consultant to perform health checks and assessments on RabbitMQ installations for clients. This will include analyzing the RabbitMQ configuration, architecture, and code interfacing with Rabbit. Requires a high level of expertise and understanding of RabbitMQ. These will be ongoing Engagements, which will be for Two to Four weeks at a time, but could be longer. This individual will also be responsible for customer support requests.
+**GitHub Repo:** https://github.com/9KMan/JOB-20260623222809-000105
+**Lead:** 
+**Client:** Unknown (consulting firm)
+**Tier:** MICRO
+**Budget:** $50-$100/hr
+**Rate:** N/A
+**Timeline:** 4-8 weeks
 
 ## 2. Technical Stack
 
-- **Message Broker:** RabbitMQ (cluster, HA, federation)
-- **Runtime:** Erlang/OTP (RabbitMQ internals, plugin development)
-- **Container:** Docker
-- **Languages:** Python (for tooling/test scripts), Bash
-- **Monitoring:** Prometheus, Grafana, RabbitMQ Management UI
-- **Infrastructure:** Linux, cloud VMs
+Solution Architecture · Docker · Software Architecture & Design · RabbitMQ · Apache ActiveMQ · Messaging System · Queueing · Erlang · Infrastructure Management · Microservice
 
-## 3. Scope
+## 3. Architecture
 
-### Phase 1 — RabbitMQ Health Check Framework
-- Define health check criteria and metrics
-- Build diagnostic scripts for cluster assessment
-- Document standard operating procedures
+- DevOps: Docker + docker-compose for containerization
 
-### Phase 2 — Architecture Assessment
-- Review existing RabbitMQ configurations
-- Analyze exchange/queue architecture
-- Identify bottlenecks, misconfigurations, and risks
-- Provide migration and optimization recommendations
+### API Design
+- RESTful endpoints with JSON request/response
+- Authentication via JWT (HS256) or bcrypt
+- Middleware for logging, error handling, CORS
+- Versioned routes (/api/v1/...) where applicable
 
-### Phase 3 — Security Audit
-- Review access controls, permissions, LDAP integration
-- Audit TLS/SSL configuration
-- Check for vulnerable plugins and outdated Erlang versions
-- Review user permissions and virtual host isolation
+### Data Layer
+- PostgreSQL as primary datastore
+- Connection pooling via PGBouncer or similar
+- Migration management via Alembic or raw SQL
+- Indexes on foreign keys and high-cardinality columns
 
-### Phase 4 — Performance Assessment
-- Analyze message throughput and latency
-- Identify memory/disk growth patterns
-- Review consumer prefetch, QoS settings
-- Recommend resource tuning
+### Frontend (if applicable)
+- Single-page application or server-rendered pages
+- Responsive UI with modern CSS/JS framework
+- State management for complex client-side logic
 
-### Phase 5 — Client Reporting
-- Executive summary with findings and risk ratings
-- Technical report with remediation steps
-- Runbook for ongoing operations
+## 4. Data Model
 
-## 4. Deliverables
+### Core Entities
+- Define entity schema based on job requirements
+- Use UUIDs for primary keys (not auto-increment)
+- Add created_at / updated_at timestamps to all tables
+- Soft-delete pattern where appropriate
 
-- Health check scripts (Python/Bash)
-- Architecture assessment report
-- Security audit report
-- Performance analysis report
-- Executive summary with prioritized recommendations
-- Client consultation and Q&A sessions
+### Relationships
+- Foreign key constraints with ON DELETE CASCADE
+- Many-to-many via junction tables
+- Eager loading for nested relationships in API
 
-## 5. Acceptance Criteria
+## 5. Project Structure
 
-- Health check scripts run without errors on target RabbitMQ versions
-- All deliverables delivered in agreed format (PDF/Markdown)
-- Client satisfaction confirmed via sign-off
+```
+├── api/                  # FastAPI / Express routes + schemas
+├── models/               # DB models / SQLAlchemy / Prisma
+├── services/             # Business logic layer
+├── workers/              # Background jobs (Celery, BullMQ, etc.)
+├── migrations/           # DB migrations (Alembic / Flyway)
+├── tests/                # Unit + integration tests
+├── Dockerfile            # Production container
+├── docker-compose.yml    # Local dev environment
+└── README.md             # Setup instructions
+```
+
+## 6. Out of Scope
+
+- Mobile apps (web only unless explicitly specified)
+- Multi-tenant / white-label customization
+- Performance optimization at 1M+ user scale
+
+## 7. Acceptance Criteria
+
+- [ ] Frontend UI implemented, responsive, and functional
+- [ ] Docker image builds and runs successfully
+
+**GitHub Repo:** https://github.com/9KMan/JOB-20260623222809-000105
