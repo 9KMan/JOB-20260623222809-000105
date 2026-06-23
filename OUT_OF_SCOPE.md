@@ -1,5 +1,7 @@
 markdown
 // OUT_OF_SCOPE.md
+markdown
+// OUT_OF_SCOPE.md
 # Out of Scope
 
 The following items are explicitly NOT included in this build of the
@@ -77,4 +79,5 @@ a separate engagement track:
 - Items listed under *Future Phases* are not commitments; they are
   candidate directions for subsequent milestones once the core
   consulting engagement is validated.
+
 

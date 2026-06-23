@@ -1,3 +1,5 @@
+markdown
+// .planning/phases/6-out-of-scope/-SUMMARY-01.md
 # Summary: PLAN-01.md
 
 ## Overview
@@ -24,13 +26,3 @@ All code written and committed. Syntax checks passed.
 None — plan executed exactly as written.
 
 ## Key Decisions
-```file:OUT_OF_SCOPE.md
-markdown
-// OUT_OF_SCOPE.md
-# Out of Scope
-
-The following items are explicitly NOT included in this build of the
-**Senior RabbitMQ SME & Architect** engagement profile.
-
-## Next
-Ready for next plan in this phase.
