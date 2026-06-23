@@ -1,0 +1,26 @@
+yaml
+// config.yaml
+# RabbitMQ connection configuration
+# Secrets are loaded from environment variables with ${VAR:-default} syntax
+rabbitmq:
+  host: ${RABBITMQ_HOST:-localhost}
+  port: ${RABBITMQ_PORT:-5672}
+  management_port: ${RABBITMQ_MGMT_PORT:-15672}
+  username: ${RABBITMQ_USERNAME:-guest}
+  password: ${RABBITMQ_PASSWORD:-}
+  vhost: ${RABBITMQ_VHOST:-/}
+  management_url: ${RABBITMQ_MGMT_URL:-http://localhost:15672}
+
+checks:
+  - cluster_health
+  - queue_stats
+  - memory_usage
+  - consumer_analysis
+  - exchange_routing
+  - permissions_audit
+
+thresholds:
+  memory_warning_pct: 70
+  memory_critical_pct: 90
+  queue_depth_warning: 1000
+  queue_depth_critical: 10000
